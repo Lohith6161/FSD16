@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Vidhira Farms</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        html{
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+        }
+        nav{
+            display: flex;
+            background-color:linen;
+            justify-content: space-between;
+            height: 100px;
+            position: fixed;
+            top: 0;
+            width: 100%;
+           
+        }
+        .brand{
+            height: 100px;
+            width: 100px;
+        }
+         .navbar-brand{
+            text-decoration: none;
+            font-size: 25px;
+            font-weight: 900;
+            color: indianred;
+        }
+        .nav-link{
+            text-decoration: none;
+            padding-right: 30px;
+            color: indianred;
+             font-weight: 550;
+        }
+        .nav-items{
+            display: inline;
+            margin-left: 40px;
+           
+        }
+        .navbar-text{
+            position: absolute;
+            width: 200px;
+            margin-top: 30px;
+        }
+        .navbar{
+            padding-top: 40px;
+        }
+        .hero>img{
+            width: 1270px;
+            padding-top: 100px;
+        }
+        body{
+            overflow-x: hidden;
+            
+        }
+        .menu{
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            grid-template-rows: 450px 450px 10px;
+            padding-left: 70px;
+        }
+        .card-img{
+            height: 200px;
+            width: 300px;
+            border-radius: 30px;
+            padding: 8px;
+        }
+        .card{
+            height: 400px;
+            width: 320px;
+            border-radius: 10px;
+            border: 2px solid linen;
+            background-color: linen;
+        }
+        .card-content>p{
+            text-align: justify;
+        }
+        .card-footer{
+            text-align: center;
+            button{
+                padding: 5px;
+                border-radius: 10px;
+                background-color: indianred;
+            }
+        }
+        footer{
+            background-color: antiquewhite;
+            color: indianred;
+            padding: 10px;
+            margin: 0px;
+            display: flex;
+            justify-content: flex-end;
+        }
+        #gallery>h3{
+            padding: 5px;
+        }
+        .gal-imgs>img{
+            height: 50vh;
+            width: 20vw;
+            padding: 70px;
+            border-radius: 100px;
+        }
+        #about>p{
+            text-align: justify;
+        }
+        #contact{
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            
+        }
+        iframe{
+            height: 300px;
+            width: 300px;
+            
+        }
+
+#contact {
+    padding: 50px 20px;
+    background-color: #f4f6f9;
+}
+
+#contact form {
+    width: 400px;
+    margin: auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 15px;
+}
+
+#contact h2 {
+    text-align: center;
+    color: black;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+#contact label {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    color: black;
+    margin: 15px 0 8px;
+}
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+    outline: none;
+    transition: 0.3s;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    border-color: #007bff;
+}
+#contact textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+#contact button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+   
+}
+#contact button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+#about{
+    padding-left: 11dvw;
+    
+}
+#about>.abt{
+    background-color: linen;
+    
+}
+#about>h1{
+    padding-left: 430px;
+}
+.abt{
+    padding: 50px;
+    border: 1px solid linen;
+    height :200px;
+    width: 70dvw;
+    border-radius: 20px;
+    p{
+        text-align: justify;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <nav>
+        <a class="navbar-brand" href="">
+            <img class="brand" src="logo.png" alt="">
+            <span class="navbar-text">Vidhira Farms</span>
+        </a>
+        <ul class="navbar">
+            <li class="nav-items"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-items"><a class="nav-link" href="#bestsellers">Menu</a></li>
+             <li class="nav-items"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-items"><a class="nav-link" href="#gallery">Gallery</a></li>
+            <li class="nav-items"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="hero" id="home">
+        <img src="hero.png" alt="">
+    </div>
+   
+    <section id="bestsellers">
+        <h1>Our Best Sellers</h1>
+        <div class="menu">
+            <div class="card">
+                <div class="card-header">
+                    <img src="tu.png" alt="" class="card-img">
+                    <h3>Turmeric Powder</h3>
+                </div>
+                <div class="card-content">
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odit eum dignissimos doloremque suscipit veritatis distinctio? Eligendi sint nisi commodi quaerat eum libero vitae? Repudiandae, neque illo blanditiis maiores aut nostrum!</p>
+                </div>
+                <div class="card-footer">
+                    <button>Order Now</button>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <img src="ch.png" alt="" class="card-img">
+                    <h3>Chilli Powder</h3>
+                </div>
+                <div class="card-content">
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odit eum dignissimos doloremque suscipit veritatis distinctio? Eligendi sint nisi commodi quaerat eum libero vitae? Repudiandae, neque illo blanditiis maiores aut nostrum!</p>
+                </div>
+                <div class="card-footer">
+                    <button>Order Now</button>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <img src="r.png" alt="" class="card-img">
+                    <h3>Ragi Laddu</h3>
+                </div>
+                <div class="card-content">
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odit eum dignissimos doloremque suscipit veritatis distinctio? Eligendi sint nisi commodi quaerat eum libero vitae? Repudiandae, neque illo blanditiis maiores aut nostrum!</p>
+                </div>
+                <div class="card-footer">
+                    <button>Order Now</button>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <img src="b.png" alt="" class="card-img">
+                    <h3>Besan Laddu</h3>
+                </div>
+                <div class="card-content">
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odit eum dignissimos doloremque suscipit veritatis distinctio? Eligendi sint nisi commodi quaerat eum libero vitae? Repudiandae, neque illo blanditiis maiores aut nostrum!</p>
+                </div>
+                <div class="card-footer">
+                    <button>Order Now</button>
+                </div>
+            </div>
+                <div class="card">
+                <div class="card-header">
+                    <img src="m.png" alt="" class="card-img">
+                    <h3>Murukulu</h3>
+                </div>
+                <div class="card-content">
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odit eum dignissimos doloremque suscipit veritatis distinctio? Eligendi sint nisi commodi quaerat eum libero vitae? Repudiandae, neque illo blanditiis maiores aut nostrum!</p>
+                </div>
+                <div class="card-footer">
+                    <button>Order Now</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <img src="g.png" alt="" class="card-img">
+                    <h3>Garelu</h3>
+                </div>
+                <div class="card-content">
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odit eum dignissimos doloremque suscipit veritatis distinctio? Eligendi sint nisi commodi quaerat eum libero vitae? Repudiandae, neque illo blanditiis maiores aut nostrum!</p>
+                </div>
+                <div class="card-footer">
+                    <button>Order Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="about">
+        <h1>About</h1>  
+        <div class="abt">
+        <p>
+Welcome to <b>Vidhira Farms</b>, where tradition meets quality and every product brings the taste of homemade goodness!
+We started Vidhira Farms with a simple thought: to bring natural, authentic, and traditional food products back into our daily lives. Nowadays, the increasing use of chemical pesticides, artificial additives, and other unwanted chemicals in food production has made people more conscious about what they consume. We wanted to create an alternative by offering products made with care, quality ingredients, and a focus on natural goodness.
+At Vidhira Farms, we specialize in <b>organic masalas, homemade sweets, and traditional snacks</b> that remind you of the authentic flavours of home. Our masalas bring rich aroma and taste to your cooking, while our homemade sweets and snacks are prepared with care to preserve traditional recipes and flavours. 
+Our mission is to encourage healthier food choices, support traditional food preparation methods, and bring families closer to the authentic taste of homemade products. We believe that good food is not just about taste; it is also about quality, trust, and the ingredients we use. 
+<b>Vidhira Farms Bringing you the goodness of nature, the taste of tradition, and the warmth of homemade food!
+       </p>
+       </div>
+    </section>
+
+     <section id="gallery">
+        <h1 >Gallery</h1>
+        <div class="gal-imgs">
+            <img src="1.png" alt="">
+            <img src="2.png" alt="">
+            <img src="3.png" alt="">
+        </div>
+    </section>
+    <h1>Contact Us</h1>
+    <section id="contact">
+        <!-- Change or deletion of the name attributes in the input tag will lead to empty values on record submission-->
+<form action='https://forms.zohopublic.in/lohithreddy99981gm1/form/FeedbackForm/formperma/oU5U0gALS-2H7abmuoFbXAbRDr6SxIWz46NuCd_iu4o/htmlRecords/submit' name='form' id='form' method='POST' accept-charset='UTF-8' enctype='multipart/form-data'>
+<input type="hidden" name="zf_referrer_name" value=""><!-- To Track referrals , place the referrer name within the " " in the above hidden input field -->
+<input type="hidden" name="zf_redirect_url" value=""><!-- To redirect to a specific page after record submission , place the respective url within the " " in the above hidden input field -->
+<input type="hidden" name="zc_gad" value=""><!-- If GCLID is enabled in Zoho CRM Integration, click details of AdWords Ads will be pushed to Zoho CRM -->
+<h2>Feedback Form</h2>
+<p></p>
+<label>First Name</label>
+<input type="text" maxlength="255" name="Name_First" fieldType=7 placeholder="" />
+<label>Last Name</label>
+<input type="text" maxlength="255" name="Name_Last" fieldType=7 placeholder="" />
+<label>Mobile Number</label>
+<input type="text" compname="PhoneNumber" name="PhoneNumber_countrycode" phoneFormat="1" isCountryCodeEnabled=false maxlength="20" value="" fieldType=11 id="international_PhoneNumber_countrycode" placeholder="" />
+
+<label>
+Email
+</label>
+<input type="text" maxlength="255" name="Email" value="" fieldType=9 placeholder="" />
+<label>
+Feedback
+</label>
+<textarea name="MultiLine" maxlength="65535" placeholder="" ></textarea>
+<button type="submit"><em>Submit</em></button></form>
+        
+        <dl class="citems">
+            <dt>Contact:</dt>
+            <dd><i class="fa-solid fa-phone"></i>9100775596</dd>
+            <dt>email:</dt>
+            <dd><i class="fa-regular fa-envelope"></i>vidhirafarms@gmail.com</dd>
+            <dt>Address:</dt>
+            <dd><i class="fa-solid fa-house"></i>Sri Ram Nagar Colony, Manikonda, Hyderabad 500089</dd>
+        </dl>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.239938852699!2d78.37643777440425!3d17.400269202435236!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb950056ff22bb%3A0x88907de78f5632bf!2sVIDHIRA%20FARMS!5e0!3m2!1sen!2sin!4v1796980318047!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </section>
+    <footer>
+        <p> &copy;All credits and copyrights reserved to Vidhira Farms 2026</p>
+    </footer>
+</body>
+</html>

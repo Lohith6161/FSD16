@@ -1,0 +1,98 @@
+.images{
+    height: 300px;
+    width: 260px;
+}
+.navbar{
+    background-color: cadetblue;
+    color: beige;
+}
+.navitems{
+    text-decoration: none;
+    color: beige;
+    padding: 80px;
+}
+.logo>b{
+    padding: 20px;
+}
+.nav-links{
+    list-style-type: none;
+    display: inline-block;
+}
+.navbarnav{
+    padding: 10px;
+    margin-left: 100px;
+     text-align: right;
+}
+.desti-dd{
+    display: none;
+    background-color: cadetblue;
+    list-style-type: none;
+    text-align: left;
+    position: absolute;
+    z-index: 10;
+    left: 620px;
+}
+.dditems{
+    text-decoration: none;
+    color: white;
+}
+
+.dropdown:hover .desti-dd{
+    display: block;
+}
+@media only screen and (min-width:900px) {
+    .container{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    }
+    .card-header{
+        margin-left: 30px;
+    }
+    .card{
+        width: 250px;
+        background-color: beige;
+        border: 1px solid lightgray;
+        padding: 20px;
+    }
+    .card-content>p{
+        text-align: justify;
+    }
+    .card-content>button{
+    padding: 10px;
+    border: none;
+    background-color: cadetblue;
+    color: white;
+}
+}
+@media only screen and (max-width:900px) {
+    .container{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    }
+    .card-header{
+        margin-left: 30px;
+    }
+    .card{
+        width: 250px;
+        background-color: beige;
+        border: 1px solid lightgray;
+        padding: 20px;
+    }
+    .card-content>p{
+        text-align: justify;
+    }
+    .card-content>button{
+    padding: 10px;
+    border: none;
+    background-color: cadetblue;
+    color: white;
+}
+}
+
+
+
+html{
+    scroll-behavior: smooth;
+}
