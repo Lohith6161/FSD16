@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.9/css/bootstrap.min.css" integrity="sha512-ZuV2yPmu5OcwTgfUHURSM2QYEMPA9UIPpMr/U9gJEdRB+1VcCJaUc/GJrO9WwZVNR3JB7mgzkRtRwor+BcaPAA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>My Home using Bootstrap</title>
+    <style>
+        .logo{
+            width: 80px;
+            margin-left: 50px;
+        }
+        body{
+            overflow-x: hidden;
+        }
+        .navitems{
+            list-style-type: none;
+            display: inline-block;
+            margin: 10px;
+        }
+        .navlinks{
+            text-decoration: none;
+        }
+        .hero>img{
+            width: 100%;
+        }
+        .founder>img{
+            height: 200px;
+            width: 120px;
+        }
+        .awards>div>img{
+            height: 150px;
+            width: 200px;
+        }
+        .project{
+            height: 300px;
+            width: 300px;
+        }
+    </style>
+</head>
+<body class="container">
+    <header>
+        <nav class="row p-3">
+            <div class="col-12 col-md-7">
+                <img id="home" class="logo" src="logo.png" alt="">
+            </div>
+            <ul class="navv col-12 col-md-5">
+                <li class="navitems"><a href="#home" class="navlinks">Home</a></li>
+                <li class="navitems"><a href="#about" class="navlinks">About</a></li>
+                <li class="navitems"><a href="#projects" class="navlinks">Projects</a></li>
+                <li class="navitems"><a href="#award" class="navlinks">Gallery</a></li>
+                <li class="navitems"><a href="" class="navlinks">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="hero col-12 p-3">
+        <img src="hero.jpg" alt="">
+    </div>
+    <div class="a row">
+        <h3 id="about">About</h3>
+        <div class="founder col-12 col-md-4 p-5" >
+            <img src="founder.jpg" alt="">
+        </div>
+        <div class="col-12 col-md-8 p-5">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia, quibusdam explicabo, dolorum beatae aliquam culpa enim eveniet, animi ad iusto quaerat ipsam! Repudiandae, cupiditate? Beatae eius minus tempore eos illo! Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maxime, repellat animi. Esse deleniti sit ea. Quas, distinctio ipsam, consequatur odio dignissimos modi facilis quo omnis pariatur adipisci a dolores enim.</p>
+        </div>
+    </div>
+
+    <div id="award" class="awards row">
+        <h3>Awards</h3>
+        <div class="col-12 col-md-4">
+            <img src="award1.png" alt="">
+        </div>
+        <div class="col-12 col-md-4">
+            <img src="award2.jpg" alt="">
+        </div>
+        <div class="col-12 col-md-4">
+            <img src="award3.webp" alt="">
+        </div>
+    </div>
+
+    <div class="row">
+        <h3 id="projects">Projects</h3>
+        <div class="col-12 col-md-4">
+            <img class="project" src="naw.jpg" alt="">
+            <h6>My Home Navadweepa</h6>
+        </div>
+        <div class="col-12 col-md-8">
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Perspiciatis praesentium odit quaerat quasi perferendis tempore rem laboriosam expedita quidem cupiditate consequatur, id reprehenderit, debitis vitae necessitatibus non, alias earum aspernatur! Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim asperiores, sapiente animi neque eius corporis nostrum odit sunt veniam aperiam magni officia rerum harum veritatis! Soluta, sed! Reiciendis, cupiditate repudiandae. Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit vitae minus aliquid labore eligendi, error quod dolores amet quisquam dignissimos unde alias voluptatem, quae nisi vero? Consequuntur possimus non sint?</p>
+        </div>
+
+
+        <div class="col-12 col-md-8">
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Consectetur mollitia rerum minima asperiores. Ipsum, quia libero placeat soluta expedita voluptas blanditiis perspiciatis, delectus fugiat debitis sit ea minus reprehenderit tempore? Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequuntur autem nobis amet iusto. Atque quis incidunt ipsa quae, corrupti dicta impedit odio, alias rem dolores dolore eum similique laboriosam voluptate! Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fugiat animi adipisci est voluptatibus nihil id corrupti debitis autem dolorum dolore dolorem qui accusantium tenetur aliquid commodi illum, laboriosam non distinctio?</p>
+        </div>
+        <div class="col-12 col-md-4">
+            <img class="project" src="jewel.jpg" alt="">
+            <h6>My Home Jewel</h6>
+        </div>
+    </div>
+</body>
+</html>
