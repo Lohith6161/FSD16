@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.9/css/bootstrap.min.css" integrity="sha512-ZuV2yPmu5OcwTgfUHURSM2QYEMPA9UIPpMr/U9gJEdRB+1VcCJaUc/GJrO9WwZVNR3JB7mgzkRtRwor+BcaPAA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.9/js/bootstrap.bundle.min.js" integrity="sha512-e+7khtwPXnlvjbSjbxVllU8uzgqxAQhYZ1II5AyKC8G/IGlMsYo+YaUUea4Dnfv6adjq7+dOMPXFKOPTPfHJAQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>BootstrapAccordion</title>
+</head>
+<body>
+    <div class=row">
+        <div class="col-12 col-md-3">
+            <div class="accordion" id="acc">
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <img class="img-fluid" src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRmRD8cVzBaS4gl1bfbaSlgXQq9mharhdPdDp3IiIoRVvFL35aO4T88rKgCpHaIu6DsgQXqcWuqBYiyR05djTLWhO_sZZiUL76p67PbejKd7eqZBqBvoyP42CxM07WAZ7Wc&usqp=CAc" alt="">
+                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#first">Product Specifications</button>
+                    </h3>
+
+                    <div class="collapse" data-bs-parent="#acc" id="first">
+                        <div class="accordion-body">
+                            <ul>
+                                <li>RAM:16GB</li>
+                                <li>Processor:i5 13th Gen</li>
+                                <li>GPU:4GB RTX 4050</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3 class="accordion-header">
+                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#firs">Price</button>
+                    </h3>
+
+                    <div class="collapse" data-bs-parent="#acc" id="firs">
+                        <div class="accordion-body">
+                            <span class="badge bg-warning"><h3>&#8377; 100000</h3></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
