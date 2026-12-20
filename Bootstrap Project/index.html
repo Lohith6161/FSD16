@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.9/css/bootstrap.min.css" integrity="sha512-ZuV2yPmu5OcwTgfUHURSM2QYEMPA9UIPpMr/U9gJEdRB+1VcCJaUc/GJrO9WwZVNR3JB7mgzkRtRwor+BcaPAA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.9/js/bootstrap.bundle.min.js" integrity="sha512-e+7khtwPXnlvjbSjbxVllU8uzgqxAQhYZ1II5AyKC8G/IGlMsYo+YaUUea4Dnfv6adjq7+dOMPXFKOPTPfHJAQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Organic Farm</title>
+</head>
+<style>
+    .navv{
+        background-color: #315C3B;
+    }
+    .dd{
+        background-color: #315C3B;
+    }
+    .bg{
+        background-color: #315C3B;
+    }
+    .hero{
+        background-color: #F5EEDC;
+    }
+    .about{
+        p{
+            text-align: justify;
+        }
+    }
+    .prod{
+        background-color: #E6EEDC;
+    }
+</style>
+<body>
+    <div class="container-fluid navv">
+        <nav class="navbar navbar-expand-md">
+            <a href="" class="navbar-brand text-white"><h3 class="">Vidhira Farms</h3></a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#mynav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mynav">
+                <ul class="navbar-nav ms-md-auto">
+                    <li class="nav-item"><a href="#home" class="nav-link text-white">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link text-white">About Us</a></li>
+                    <li class="nav-item dropdown">
+                        <a href="#products" class="nav-link text-white dropdown-toggle" data-bs-toggle="dropdown">Products</a>
+                        <ul class="dropdown-menu dd">
+                            <li><a href="#mas" class="dropdown-item text-white">Organic Masalas</a></li>
+                            <li><a href="#gro" class="dropdown-item text-white">Organic Groceries</a></li>
+                            <li><a href="#swe" class="dropdown-item text-white">Homemade Sweets</a></li>
+                            <li><a href="#sna" class="dropdown-item text-white">Homemade Snacks</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="gallery.html" target="_blank" class="nav-link text-white">Gallery</a></li>
+                    <li class="nav-item"><a href="contact.html" target="_blank" class="nav-link text-white">Contact</a></li>
+                    <li class="nav-item"><button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#loginmodal">Login</button></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+    <div class="modal fade" id="loginmodal">
+        <div class="modal-dialog">
+            <div class="modal-content hero">
+                <div class="modal-header">
+                    <h3>Login</h3>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+            
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label for="" class="form-label">Username</label>
+                        <input type="text" name="" id="" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="" class="form-label">Password</label>
+                        <input type="password" name="" id="" class="form-control">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-primary">Login</button>
+                    <button class="btn btn-danger" data-bs-dismiss="modal">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid">
+
+        <div class="row p-5 hero" id="home">
+            <div class="col-12 col-md-1"></div>
+            <div class="col-12 col-md-10 carousel slide" data-bs-ride="carousel" data-bs-interval="5000" id="mycar">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img class="img-fluid" src="rice.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="carousel-item">
+                        <img class="img-fluid" src="masala.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="carousel-item">
+                        <img class="img-fluid" src="ragi.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="carousel-item">
+                        <img class="img-fluid" src="snacks.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#mycar">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" data-bs-slide="next" data-bs-target="#mycar">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div><br>
+        
+        <div class="row about" id="about">
+            <div class="col-12 col-md-6">
+                <h3 class="">Bringing Nature Closer to You</h3>
+                <p>Vidhira Farms was started with a simple vision of bringing natural and quality food products to every home.
+                 In today's world, the increasing use of pesticides and chemicals in food has made people more conscious about what they eat. 
+                 We believe that healthy living begins with choosing better food. Our store offers a variety of organic masalas, fresh groceries, traditional homemade sweets and delicious snacks. 
+                 We focus on selecting quality ingredients and maintaining freshness in every product. Our goal is to bring back the authentic taste of traditional homemade foods. 
+                 We believe in natural goodness, quality and customer satisfaction. Every product reflects our commitment to providing better food choices for families. 
+                 We continuously strive to build trust with our customers through quality and care.
+                 </p>
+                 <h6>Vidhira Farms - Bringing Nature's Goodness to Your Home!</h6>
+            </div>
+            <div class="col-12 col-md-6">
+                <img class="img-fluid p-3 rounded rounded-5" src="about.png" alt="">
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid prod" id="products">
+        <h3 >From Our Farm to Your Home</h3>
+        <div class="row justify-content-center text-center pb-5">
+            <div class="col-12 col-md-4 ">
+                <h4 id="mas">Organic Masalas</h4>
+                <img class="img-fluid img-thumbnail mb-3" src="Orgmas.png" alt="">
+                <button class="btn btn-secondary rounded-4" data-bs-toggle="collapse" data-bs-target="#images">Explore</button>
+                    
+                <div class="collapse" id="images">
+                        
+                    <div class="card">
+                        <div class="card-header">
+                            <img class="card-img" src="tur.png" alt="">
+                        </div>
+        
+                        <div class="card-body">
+                            <h4 class="text-center">Turmeric Powder</h4>
+                            <p>Experience the natural goodness of pure turmeric powder, carefully prepared from quality turmeric roots. Rich in natural colour and flavour, it adds freshness and authentic taste to your everyday cooking. Perfect for curries, traditional recipes and healthy meals.</p>
+                        </div>
+        
+                        <div class="card-footer">
+                            <button class="btn btn-secondary">Order Now</button>
+                        </div>
+                    </div><br>
+
+                    <div class="card">
+                       <div class="card-header">
+                           <img class="card-img" src="chilli.png" alt="">
+                       </div>
+    
+                       <div class="card-body">
+                           <h4 class="text-center">Chilli Powder</h4>
+                           <p>Add a burst of authentic taste, rich colour and natural spiciness to your dishes with our homemade chilli powder. Prepared from carefully selected quality red chillies and traditionally processed to preserve their natural flavour and aroma. Perfect for curries, pickles and everyday cooking.</p>
+                       </div>
+    
+                       <div class="card-footer">
+                           <button class="btn btn-secondary">Order Now</button>
+                       </div>
+                    </div><br>
+                        
+                    <div class="card">
+                       <div class="card-header">
+                           <img class="card-img" src="cor.png" alt="">
+                       </div>
+    
+                       <div class="card-body">
+                           <h4 class="text-center">Coriander Powder</h4>
+                           <p>Bring home the authentic aroma and refreshing flavour of our pure coriander powder. Made from carefully selected coriander seeds and traditionally ground to retain their natural fragrance and taste. Perfect for curries, dals, gravies and all your favourite homemade dishes.</p>
+                       </div>
+    
+                       <div class="card-footer">
+                           <button class="btn btn-secondary">Order Now</button>
+                       </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-2"></div>
+            <div class="col-12 col-md-4">
+                <h4 id="gro">Organic Groceries</h4>
+                <img class="img-fluid img-thumbnail mb-3" src="orgspie.png" alt="">
+                <button class="btn btn-secondary rounded-4" data-bs-toggle="collapse" data-bs-target="#image">Explore</button>
+                    
+                <div class="collapse" id="image">
+                    <div class="card">
+                        <div class="card-header">
+                            <img class="card-img" src="rice1.png" alt="">
+                        </div>
+        
+                        <div class="card-body">
+                            <h4 class="text-center">Organic Rice</h4>
+                            <p>Enjoy the natural goodness of quality organic rice, carefully selected to bring purity and freshness to your everyday meals. Naturally rich in taste and aroma, our rice is perfect for preparing delicious biryani, steamed rice, pulao and traditional dishes. A wholesome choice for your family's daily nutrition.</p>
+                        </div>
+        
+                        <div class="card-footer">
+                            <button class="btn btn-secondary">Order Now</button>
+                        </div>
+                     </div><br>
+                     <div class="card">
+                        <div class="card-header">
+                            <img class="card-img" src="dal.png" alt="">
+                        </div>
+        
+                        <div class="card-body">
+                            <h4 class="text-center">Tor Dal</h4>
+                            <p>Enjoy the rich taste and natural goodness of our carefully selected Toor Dal. Known for its delicious flavour and protein content, it is perfect for preparing traditional Indian dishes like dal, sambar, rasam and everyday curries. A wholesome addition to your family's healthy meals.</p>
+                        </div>
+        
+                        <div class="card-footer">
+                            <button class="btn btn-secondary">Order Now</button>
+                        </div>
+                     </div><br>
+                    
+                     <div class="card">
+                        <div class="card-header">
+                            <img class="card-img" src="wheat.png" alt="">
+                        </div>
+        
+                        <div class="card-body">
+                            <h4 class="text-center">Organic Wheat</h4>
+                            <p>Bring home the natural goodness of quality wheat, carefully selected to provide freshness, taste and nourishment. Our wheat is perfect for preparing soft chapatis, rotis, bread and other traditional homemade dishes. A wholesome grain that makes every meal healthier and more satisfying.</p>
+                        </div>
+        
+                        <div class="card-footer">
+                            <button class="btn btn-secondary">Order Now</button>
+                        </div>
+                     </div>
+                </div>
+            </div>
+        </div>
+            
+    
+        <div class="row justify-content-center text-center">
+            <div class="col-12 col-md-4">
+                <h4 id="swe">Homemade Sweets</h4>
+                <img class="img-fluid img-thumbnail mb-3" src="hmsweets.png" alt="">
+                <button class="btn btn-secondary rounded-4" data-bs-toggle="collapse" data-bs-target="#imag">Explore</button><br><br>
+                <div class="collapse" id="imag">
+                    <div class="card">
+                        <div class="card-header">
+                            <img class="card-img" src="areselu.png" alt="">
+                        </div>
+        
+                        <div class="card-body">
+                            <h4 class="text-center">Ariselu</h4>
+                            <p>Enjoy the authentic taste of traditional Andhra Ariselu, lovingly prepared using rice flour and pure jaggery. With its soft texture and rich sweetness, this festive delicacy brings the flavour of tradition to every occasion. Perfect for celebrations and family gatherings.</p>
+                        </div>
+        
+                        <div class="card-footer">
+                            <button class="btn btn-secondary">Order Now</button>
+                        </div>
+                    </div><br>
+                    <div class="card">
+                        <div class="card-header">
+                            <img class="card-img" src="sunnunda.png" alt="">
+                        </div>
+        
+                        <div class="card-body">
+                            <h4 class="text-center">Sunnundalu</h4>
+                            <p>Enjoy the traditional taste of Andhra Sunnundalu, lovingly prepared using roasted urad dal, jaggery and pure ghee. These delicious homemade laddus have a rich flavour, soft texture and the goodness of traditional ingredients. A perfect sweet treat for festivals and everyday enjoyment.</p>
+                        </div>
+        
+                        <div class="card-footer">
+                            <button class="btn btn-secondary">Order Now</button>
+                        </div>
+                    </div><br>
+                    
+                    <div class="card">
+                        <div class="card-header">
+                            <img class="card-img" src="ragi1.png" alt="">
+                        </div>
+        
+                        <div class="card-body">
+                            <h4 class="text-center">Ragi Laddu</h4>
+                            <p>Experience the goodness of nutritious Ragi Laddus, prepared using wholesome finger millet (ragi) and natural sweeteners. These delicious homemade laddus offer a delightful taste along with the goodness of traditional ingredients. A perfect healthy snack for the whole family.</p>
+                        </div>
+        
+                        <div class="card-footer">
+                            <button class="btn btn-secondary">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="col-12 col-md-2"></div>
+            <div class="col-12 col-md-4">
+                <h4 id="sna">Homemade Snacks</h4>
+                <img class="img-fluid img-thumbnail mb-3" src="hmsnacks.png" alt="">
+                <button class="btn btn-secondary rounded-4" data-bs-toggle="collapse" data-bs-target="#ima">Explore</button>
+                    
+                <div class="collapse" id="ima">
+                    <div class="card">
+                        <div class="card-header">
+                            <img class="card-img" src="murukulu.png" alt="">
+                        </div>
+        
+                        <div class="card-body">
+                            <h4 class="text-center">Murukulu</h4>
+                            <p>Enjoy the crispy and crunchy taste of traditional homemade Murukulu, prepared using quality rice flour, gram flour and a blend of aromatic spices. Perfectly shaped and fried to golden perfection, they make a delicious snack for tea time and family gatherings.</p>
+                        </div>
+        
+                        <div class="card-footer">
+                            <button class="btn btn-secondary">Order Now</button>
+                        </div>
+                     </div><br>
+                     <div class="card">
+                        <div class="card-header">
+                            <img class="card-img" src="bondhi.png" alt="">
+                        </div>
+        
+                        <div class="card-body">
+                            <h4 class="text-center">Boondhi Mixture</h4>
+                            <p>Treat yourself to our delicious homemade Boondi Mixture, a tasty combination of crunchy boondi, savoury ingredients and carefully blended spices. Every bite offers a perfect balance of crunch and flavour, making it an ideal snack for any occasion.</p>
+                        </div>
+        
+                        <div class="card-footer">
+                            <button class="btn btn-secondary">Order Now</button>
+                        </div>
+                     </div><br>
+                    
+                     <div class="card">
+                        <div class="card-header">
+                            <img class="card-img" src="chekkalu.png" alt="">
+                        </div>
+        
+                        <div class="card-body">
+                            <h4 class="text-center">Chekkalu</h4>
+                            <p>Taste the authentic flavour of traditional Andhra Chekkalu, prepared with rice flour, peanuts, sesame seeds and selected spices. These golden, crispy rice crackers are full of homemade goodness and are perfect for enjoying with your evening tea.</p>
+                        </div>
+        
+                        <div class="card-footer">
+                            <button class="btn btn-secondary">Order Now</button>
+                        </div>
+                     </div>
+                </div>
+            </div>
+        </div> 
+    </div>
+
+
+    <footer class="container-fluid bg text-white text-center p-3">
+        <h5>Vidhira Farms</h5>
+        <p class="mb-2">Freshness from Nature to Your Home!</p>
+        <h3>
+        <i class="fa-brands fa-square-instagram"></i>
+        <i class="fa-brands fa-square-facebook"></i>
+        <i class="fa-brands fa-square-x-twitter"></i>
+        <i class="fa-regular fa-envelope"></i>
+        <i class="fa-brands fa-square-whatsapp"></i>
+        </h3>
+        <p class="d-flex justify-content-end">&copy; 2026 Vidhira Farms. All Rights Reserved.</p>
+    </footer>     
+</body>
+</html>  
