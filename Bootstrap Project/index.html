@@ -9,6 +9,9 @@
     <title>Organic Farm</title>
 </head>
 <style>
+    html{
+        scroll-padding-top: 67px;
+    }
     .navv{
         background-color: #315C3B;
     }
@@ -31,8 +34,8 @@
     }
 </style>
 <body>
-    <div class="container-fluid navv">
-        <nav class="navbar navbar-expand-md">
+    <div class="container-fluid">
+        <nav class="navbar navbar-expand-md fixed-top navv">
             <a href="" class="navbar-brand text-white"><h3 class="">Vidhira Farms</h3></a>
             <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#mynav">
                 <span class="navbar-toggler-icon"></span>
@@ -84,7 +87,7 @@
         </div>
     </div>
 
-    <div class="container-fluid">
+    <div class="container-fluid pt-5 mt-3">
 
         <div class="row p-5 hero" id="home">
             <div class="col-12 col-md-1"></div>
@@ -148,7 +151,33 @@
         
                         <div class="card-body">
                             <h4 class="text-center">Turmeric Powder</h4>
-                            <p>Experience the natural goodness of pure turmeric powder, carefully prepared from quality turmeric roots. Rich in natural colour and flavour, it adds freshness and authentic taste to your everyday cooking. Perfect for curries, traditional recipes and healthy meals.</p>
+                            <div class="accordion" id="mainacc">
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#first">
+                                            About Product
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="first" data-bs-parent="#mainacc">
+                                        <div class="accordion-body">
+                                            <p>Experience the natural goodness of pure turmeric powder, carefully prepared from quality turmeric roots. Rich in natural colour and flavour, it adds freshness and authentic taste to your everyday cooking. Perfect for curries, traditional recipes and healthy meals.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#firs">
+                                            Price
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="firs" data-bs-parent="#mainacc">
+                                        <div class="accordion-body">
+                                            <p class="text-muted">₹80(250gm)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
         
                         <div class="card-footer">
@@ -163,8 +192,35 @@
     
                        <div class="card-body">
                            <h4 class="text-center">Chilli Powder</h4>
-                           <p>Add a burst of authentic taste, rich colour and natural spiciness to your dishes with our homemade chilli powder. Prepared from carefully selected quality red chillies and traditionally processed to preserve their natural flavour and aroma. Perfect for curries, pickles and everyday cooking.</p>
-                       </div>
+                           
+                           <div class="accordion" id="mainacc2">
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#second">
+                                            About Product
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="second" data-bs-parent="#mainacc2">
+                                        <div class="accordion-body">
+                                            <p>Add a burst of authentic taste, rich colour and natural spiciness to your dishes with our homemade chilli powder. Prepared from carefully selected quality red chillies and traditionally processed to preserve their natural flavour and aroma. Perfect for curries, pickles and everyday cooking.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#secon">
+                                            Price
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="secon" data-bs-parent="#mainacc2">
+                                        <div class="accordion-body">
+                                            <p class="text-muted">₹100(250gm)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
     
                        <div class="card-footer">
                            <button class="btn btn-secondary">Order Now</button>
@@ -178,7 +234,34 @@
     
                        <div class="card-body">
                            <h4 class="text-center">Coriander Powder</h4>
-                           <p>Bring home the authentic aroma and refreshing flavour of our pure coriander powder. Made from carefully selected coriander seeds and traditionally ground to retain their natural fragrance and taste. Perfect for curries, dals, gravies and all your favourite homemade dishes.</p>
+                           
+                           <div class="accordion" id="mainacc3">
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#third">
+                                            About Product
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="third" data-bs-parent="#mainacc3">
+                                        <div class="accordion-body">
+                                            <p>Bring home the authentic aroma and refreshing flavour of our pure coriander powder. Made from carefully selected coriander seeds and traditionally ground to retain their natural fragrance and taste. Perfect for curries, dals, gravies and all your favourite homemade dishes.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#thir">
+                                            Price
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="thir" data-bs-parent="#mainacc3">
+                                        <div class="accordion-body">
+                                            <p class="text-muted">₹80(250gm)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
                        </div>
     
                        <div class="card-footer">
@@ -202,7 +285,34 @@
         
                         <div class="card-body">
                             <h4 class="text-center">Organic Rice</h4>
-                            <p>Enjoy the natural goodness of quality organic rice, carefully selected to bring purity and freshness to your everyday meals. Naturally rich in taste and aroma, our rice is perfect for preparing delicious biryani, steamed rice, pulao and traditional dishes. A wholesome choice for your family's daily nutrition.</p>
+
+                            <div class="accordion" id="mainacc4">
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#four">
+                                            About Product
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="four" data-bs-parent="#mainacc4">
+                                        <div class="accordion-body">
+                                            <p>Enjoy the natural goodness of quality organic rice, carefully selected to bring purity and freshness to your everyday meals. Naturally rich in taste and aroma, our rice is perfect for preparing delicious biryani, steamed rice, pulao and traditional dishes. A wholesome choice for your family's daily nutrition.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#fou">
+                                            Price
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="fou" data-bs-parent="#mainacc4">
+                                        <div class="accordion-body">
+                                            <p class="text-muted">₹79(1KG)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
         
                         <div class="card-footer">
@@ -216,9 +326,36 @@
         
                         <div class="card-body">
                             <h4 class="text-center">Tor Dal</h4>
-                            <p>Enjoy the rich taste and natural goodness of our carefully selected Toor Dal. Known for its delicious flavour and protein content, it is perfect for preparing traditional Indian dishes like dal, sambar, rasam and everyday curries. A wholesome addition to your family's healthy meals.</p>
+                            
+
+                            <div class="accordion" id="mainacc5">
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#five">
+                                            About Product
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="five" data-bs-parent="#mainacc5">
+                                        <div class="accordion-body">
+                                            <p>Enjoy the rich taste and natural goodness of our carefully selected Toor Dal. Known for its delicious flavour and protein content, it is perfect for preparing traditional Indian dishes like dal, sambar, rasam and everyday curries. A wholesome addition to your family's healthy meals.</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="accordion-item">
+                                        <h3 class="accordion-header">
+                                            <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#fiv">
+                                                Price
+                                            </button>
+                                        </h3>
+                                        <div class="collapse accordion-collapse" id="fiv" data-bs-parent="#mainacc5">
+                                            <div class="accordion-body">
+                                                <p class="text-muted">₹179(1KG)</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
-        
                         <div class="card-footer">
                             <button class="btn btn-secondary">Order Now</button>
                         </div>
@@ -231,15 +368,41 @@
         
                         <div class="card-body">
                             <h4 class="text-center">Organic Wheat</h4>
-                            <p>Bring home the natural goodness of quality wheat, carefully selected to provide freshness, taste and nourishment. Our wheat is perfect for preparing soft chapatis, rotis, bread and other traditional homemade dishes. A wholesome grain that makes every meal healthier and more satisfying.</p>
-                        </div>
-        
+                            
+
+                            <div class="accordion" id="mainacc6">
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#six">
+                                            About Product
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="six" data-bs-parent="#mainacc6">
+                                        <div class="accordion-body">
+                                            <p>Bring home the natural goodness of quality wheat, carefully selected to provide freshness, taste and nourishment. Our wheat is perfect for preparing soft chapatis, rotis, bread and other traditional homemade dishes. A wholesome grain that makes every meal healthier and more satisfying.</p>
+                                        </div>
+                                    </div>
+                                </div>       
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#si">
+                                            Price
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="si" data-bs-parent="#mainacc6">
+                                        <div class="accordion-body">
+                                            <p class="text-muted">₹59(1KG)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>    
                         <div class="card-footer">
                             <button class="btn btn-secondary">Order Now</button>
-                        </div>
-                     </div>
+                        </div>  
+                    </div>
                 </div>
-            </div>
         </div>
             
     
@@ -256,7 +419,32 @@
         
                         <div class="card-body">
                             <h4 class="text-center">Ariselu</h4>
-                            <p>Enjoy the authentic taste of traditional Andhra Ariselu, lovingly prepared using rice flour and pure jaggery. With its soft texture and rich sweetness, this festive delicacy brings the flavour of tradition to every occasion. Perfect for celebrations and family gatherings.</p>
+                            <div class="accordion" id="mainacc7">
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#seven">
+                                            About Product
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="seven" data-bs-parent="#mainacc7">
+                                        <div class="accordion-body">
+                                            <p>Enjoy the authentic taste of traditional Andhra Ariselu, lovingly prepared using rice flour and pure jaggery. With its soft texture and rich sweetness, this festive delicacy brings the flavour of tradition to every occasion. Perfect for celebrations and family gatherings.</p>
+                                        </div>
+                                    </div>
+                                </div>           
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#seve">
+                                            Price
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="seve" data-bs-parent="#mainacc7">
+                                        <div class="accordion-body">
+                                            <p class="text-muted">₹159(250gm)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
         
                         <div class="card-footer">
@@ -270,7 +458,32 @@
         
                         <div class="card-body">
                             <h4 class="text-center">Sunnundalu</h4>
-                            <p>Enjoy the traditional taste of Andhra Sunnundalu, lovingly prepared using roasted urad dal, jaggery and pure ghee. These delicious homemade laddus have a rich flavour, soft texture and the goodness of traditional ingredients. A perfect sweet treat for festivals and everyday enjoyment.</p>
+                            <div class="accordion" id="mainacc8">
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#eight">
+                                            About Product
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="eight" data-bs-parent="#mainacc8">
+                                        <div class="accordion-body">
+                                            <p>Enjoy the traditional taste of Andhra Sunnundalu, lovingly prepared using roasted urad dal, jaggery and pure ghee. These delicious homemade laddus have a rich flavour, soft texture and the goodness of traditional ingredients. A perfect sweet treat for festivals and everyday enjoyment.</p>
+                                        </div>
+                                    </div>
+                                </div>           
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#eigh">
+                                            Price
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="eigh" data-bs-parent="#mainacc8">
+                                        <div class="accordion-body">
+                                            <p class="text-muted">₹199(250gm)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
         
                         <div class="card-footer">
@@ -285,7 +498,32 @@
         
                         <div class="card-body">
                             <h4 class="text-center">Ragi Laddu</h4>
-                            <p>Experience the goodness of nutritious Ragi Laddus, prepared using wholesome finger millet (ragi) and natural sweeteners. These delicious homemade laddus offer a delightful taste along with the goodness of traditional ingredients. A perfect healthy snack for the whole family.</p>
+                            <div class="accordion" id="mainacc9">
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#nine">
+                                            About Product
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="nine" data-bs-parent="#mainacc9">
+                                        <div class="accordion-body">
+                                            <p>Experience the goodness of nutritious Ragi Laddus, prepared using wholesome finger millet (ragi) and natural sweeteners. These delicious homemade laddus offer a delightful taste along with the goodness of traditional ingredients. A perfect healthy snack for the whole family.</p>
+                                        </div>
+                                    </div>
+                                </div>           
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#nin">
+                                            Price
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="nin" data-bs-parent="#mainacc9">
+                                        <div class="accordion-body">
+                                            <p class="text-muted">₹249(250gm)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
         
                         <div class="card-footer">
@@ -310,7 +548,33 @@
         
                         <div class="card-body">
                             <h4 class="text-center">Murukulu</h4>
-                            <p>Enjoy the crispy and crunchy taste of traditional homemade Murukulu, prepared using quality rice flour, gram flour and a blend of aromatic spices. Perfectly shaped and fried to golden perfection, they make a delicious snack for tea time and family gatherings.</p>
+
+                            <div class="accordion" id="mainacc10">
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#ten">
+                                            About Product
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="ten" data-bs-parent="#mainacc10">
+                                        <div class="accordion-body">
+                                            <p>Enjoy the crispy and crunchy taste of traditional homemade Murukulu, prepared using quality rice flour, gram flour and a blend of aromatic spices. Perfectly shaped and fried to golden perfection, they make a delicious snack for tea time and family gatherings.</p>
+                                        </div>
+                                    </div>
+                                </div>           
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#te">
+                                            Price
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="te" data-bs-parent="#mainacc10">
+                                        <div class="accordion-body">
+                                            <p class="text-muted">₹299(1KG)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
         
                         <div class="card-footer">
@@ -324,7 +588,34 @@
         
                         <div class="card-body">
                             <h4 class="text-center">Boondhi Mixture</h4>
-                            <p>Treat yourself to our delicious homemade Boondi Mixture, a tasty combination of crunchy boondi, savoury ingredients and carefully blended spices. Every bite offers a perfect balance of crunch and flavour, making it an ideal snack for any occasion.</p>
+                            
+
+                            <div class="accordion" id="mainacc11">
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#eleven">
+                                            About Product
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="eleven" data-bs-parent="#mainacc11">
+                                        <div class="accordion-body">
+                                            <p>Treat yourself to our delicious homemade Boondi Mixture, a tasty combination of crunchy boondi, savoury ingredients and carefully blended spices. Every bite offers a perfect balance of crunch and flavour, making it an ideal snack for any occasion.</p>
+                                        </div>
+                                    </div>
+                                </div>           
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#eleve">
+                                            Price
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="eleve" data-bs-parent="#mainacc11">
+                                        <div class="accordion-body">
+                                            <p class="text-muted">₹299(1KG)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
         
                         <div class="card-footer">
@@ -339,7 +630,34 @@
         
                         <div class="card-body">
                             <h4 class="text-center">Chekkalu</h4>
-                            <p>Taste the authentic flavour of traditional Andhra Chekkalu, prepared with rice flour, peanuts, sesame seeds and selected spices. These golden, crispy rice crackers are full of homemade goodness and are perfect for enjoying with your evening tea.</p>
+                            
+
+                            <div class="accordion" id="mainacc12">
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#tweleve">
+                                            About Product
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="tweleve" data-bs-parent="#mainacc12">
+                                        <div class="accordion-body">
+                                            <p>Taste the authentic flavour of traditional Andhra Chekkalu, prepared with rice flour, peanuts, sesame seeds and selected spices. These golden, crispy rice crackers are full of homemade goodness and are perfect for enjoying with your evening tea.</p>
+                                        </div>
+                                    </div>
+                                </div>           
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#twelev">
+                                            Price
+                                        </button>
+                                    </h3>
+                                    <div class="collapse accordion-collapse" id="twelev" data-bs-parent="#mainacc12">
+                                        <div class="accordion-body">
+                                            <p class="text-muted">₹349(1KG)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
         
                         <div class="card-footer">
@@ -350,18 +668,15 @@
             </div>
         </div> 
     </div>
-
+    </div>
 
     <footer class="container-fluid bg text-white text-center p-3">
         <h5>Vidhira Farms</h5>
         <p class="mb-2">Freshness from Nature to Your Home!</p>
-        <h3>
-        <i class="fa-brands fa-square-instagram"></i>
-        <i class="fa-brands fa-square-facebook"></i>
-        <i class="fa-brands fa-square-x-twitter"></i>
-        <i class="fa-regular fa-envelope"></i>
-        <i class="fa-brands fa-square-whatsapp"></i>
-        </h3>
+        <h5>Follow Us On!</h5>
+        <a href="https://www.instagram.com/vidhirafarms/" target="_blank" class="text-white h3"><i class="fa-brands fa-square-instagram"></i></a>
+        <a href="https://www.facebook.com/VIDHIRAFARMS/" target="_blank" class="text-white h3"><i class="fa-brands fa-square-facebook"></i></a>
+        <a href="" class="text-white h3"><i class="fa-brands fa-square-x-twitter"></i></a>
         <p class="d-flex justify-content-end">&copy; 2026 Vidhira Farms. All Rights Reserved.</p>
     </footer>     
 </body>
