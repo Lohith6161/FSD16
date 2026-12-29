@@ -37,7 +37,7 @@ var marvel=["Ironman","Thor","capt america"]
 // var res=bahubali.concat(marvel)
 // console.log(res)
 
-var arr=[7,14,19,2,21,39,50]
+var arr=[7,14,19,2,21,50,39]
 // var res=arr.sort((a,b)=>a-b);
 // console.log(res);
 
@@ -71,5 +71,20 @@ var arr=[7,14,19,2,21,39,50]
 // var res=arr.reduce((acc,a)=> acc+a,10)
 // console.log(res)
 
-var res=arr.filter((a)=>a%2==0).reduce((acc,a)=>acc+a)
+// var res=arr.filter((a)=>a%2==0).reduce((acc,a)=>acc+a)
+// console.log(res)
+
+// var res=arr.filter((a)=>a%2!=0).reduce((acc,a)=>acc+a);
+// console.log(res)
+
+// var res=arr.findIndex(ele=>ele>30)
+// console.log(res)
+
+// var res=arr.find(ele=>ele>30)
+// console.log(res)
+
+// var res=arr.every(a=>a>0);
+// console.log(res)
+
+var res=arr.some(a=>a%2==0);
 console.log(res)
