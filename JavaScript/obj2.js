@@ -5,14 +5,29 @@ var students=[
     {fullname:"jack",age:18,location:"uppal",course:"fsd"}
 ]
 
+
+// var res=students.map(a=>{
+//     return{
+//         ...a,
+//         fullname:a.fullname.toUpperCase()
+//     }
+// })
+
 for(let s of students){
-    s.isAdult=false;
-    s.age>=18? s.isAdult=true:s.isAdult=false;
-    for(let a in s){
-        console.log(a+" : "+s[a]);
+    if(s.age>=18)
+    for(let k in s){
+            console.log(k+" : "+s[k])
     }
-    console.log("--------------")
 }
+
+// for(let s of students){
+//     s.isAdult=false;
+//     s.age>=18? s.isAdult=true:s.isAdult=false;
+//     for(let a in s){
+//         console.log(a+" : "+s[a]);
+//     }
+//     console.log("--------------")
+// }
 
 // var res=students.map(s=>{
 //     return{
